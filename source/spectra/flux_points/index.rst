@@ -333,4 +333,7 @@ Likelihood Columns
     * Dimension: nebins x nnorms
     * Scan over delta LogLikelihood value vs. normalization in each
       energy bin.  The Delta-Loglikelihood is evaluated with respect
-      to the zero normalization model (``loglike_null``).
+      to the zero normalization model (``loglike_null``).  If there is
+      no ``loglike_null`` column, it is evaluated with respect to the
+      best-fit model (``loglike``), as in files from Fermipy and
+      *gttscube*.

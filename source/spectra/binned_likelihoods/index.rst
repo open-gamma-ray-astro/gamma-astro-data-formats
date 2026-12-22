@@ -175,6 +175,7 @@ Optional Columns
 * ``norm_errp`` -- ndim: 1, Dimension: nebins
 * ``norm_errn`` -- ndim: 1, Dimension: nebins
 * ``norm_ul`` -- ndim: 1, Dimension: nebins
+* ``loglike_null`` -- ndim: 1, Dimension: nebins
 
 
 .. _likelihood_sed_cube:
