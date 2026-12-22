@@ -60,7 +60,6 @@ norm_vals = np.hstack((norm_vals_lo, norm_vals_hi))
 dll_vals = -0.5 * (norm_vals - norm[:, np.newaxis]) ** 2 / \
     norm_err[:, np.newaxis] ** 2
 
-norm_vals *= norm[:, None]
 loglike = 0.5 * (norm / norm_err)**2.0
 loglike_null = np.zeros_like(loglike)
 
